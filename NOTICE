@@ -1,0 +1,13 @@
+ProductivePro
+Copyright (C) 2022 Muhammad Furqan
+
+This product includes software developed as part of NetGuard:
+
+  NetGuard — a no-root firewall for Android
+  Copyright (C) 2015-2022 Marcel Bokhorst (M66B)
+  https://github.com/M66B/NetGuard
+  Licensed under the GNU General Public License v3.0 or later.
+
+The `netguard` module in this repository is derived from that project. Because
+NetGuard is distributed under the GPL-3.0, this project as a whole is
+distributed under the same licence. See LICENSE for the full text.

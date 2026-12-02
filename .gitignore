@@ -1,0 +1,8 @@
+
+# Secrets / local config — never commit
+local.properties
+app/google-services.json
+netguard/google-services.json
+*.jks
+*.keystore
+key.properties
